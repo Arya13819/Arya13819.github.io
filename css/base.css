@@ -1,0 +1,71 @@
+/* ==========================================================================
+   base.css: shared by every profile page.
+   Only resets, tokens that are theme-agnostic, and utilities live here.
+   Colours, fonts and layout belong in the theme-*.css files.
+   ========================================================================== */
+
+:root {
+  /* 8px spacing scale */
+  --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s6: 48px; --s8: 64px; --s12: 96px;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  /* themes override these */
+  --focus: #FF9F43;
+  --toast-bg: #eef1f7;
+  --toast-fg: #070b16;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { min-height: 100vh; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img, svg, canvas { display: block; max-width: 100%; }
+ul, ol { list-style: none; }
+a { color: inherit; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; }
+[hidden] { display: none !important; }
+
+/* Numbers always line up */
+.num, time, [data-count], table, dd { font-variant-numeric: tabular-nums; }
+.num .txt { font-variant-numeric: normal; } /* words inside a number slot (e.g. "End-to-end") */
+
+/* Visible focus everywhere (keyboard only) */
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+.skip-link {
+  position: absolute; left: var(--s2); top: -64px; z-index: 1000;
+  padding: var(--s1) var(--s2); border-radius: var(--radius-sm);
+  background: var(--toast-bg); color: var(--toast-fg); font-weight: 700; text-decoration: none;
+  transition: top .2s;
+}
+.skip-link:focus { top: var(--s2); }
+
+/* Reveal-on-scroll (main.js adds .in). Content is visible without JS. */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+.js .reveal.in { opacity: 1; transform: none; }
+.reveal.d1 { transition-delay: .06s; } .reveal.d2 { transition-delay: .12s; } .reveal.d3 { transition-delay: .18s; }
+
+/* Toast */
+.toast {
+  position: fixed; left: 50%; bottom: var(--s4); z-index: 900;
+  transform: translate(-50%, 16px); opacity: 0; pointer-events: none;
+  padding: var(--s1) var(--s2); border-radius: 999px;
+  background: var(--toast-bg); color: var(--toast-fg); font-size: 14px; font-weight: 700;
+  transition: opacity .25s, transform .25s;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+
+/* valueHTML: keep a number and its unit together */
+.vp { white-space: nowrap; }

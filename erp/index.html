@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../" data-profile="erp">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Arya Gupta — ERPNext / Frappe Developer</title>
+<meta name="description" content="ERPNext / Frappe developer at a live manufacturing company: custom modules across Stock, Buying and Assets, Inventory, Sales and HR modules with a team of 10, 35% faster queries, 50% fewer data-entry errors. Open to ERP roles."/>
+<!-- Role-specific copy of the main portfolio: kept out of search results, canonical is the root page -->
+<meta name="robots" content="noindex, follow"/>
+<link rel="canonical" href="https://arya13819.github.io/"/>
+<meta name="theme-color" content="#ffffff"/>
+<meta property="og:title" content="Arya Gupta — ERPNext / Frappe Developer"/>
+<meta property="og:description" content="Live production ERPNext modules, 35% faster query processing, 50% fewer data-entry errors, RBAC, ETL migration and an operations dashboard. Open to ERP roles."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://arya13819.github.io/erp/"/>
+<meta property="og:image" content="https://arya13819.github.io/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23FF6B35'/><text x='50' y='66' font-family='Arial' font-weight='800' font-size='46' fill='white' text-anchor='middle'>AG</text></svg>"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/base.css"/>
+<link rel="stylesheet" href="../css/theme-erp.css"/>
+<script>/* theme before first paint: no light flash for dark users */try{var t=localStorage.getItem('erp-theme')||'light';var d=t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';if(d)document.querySelector('meta[name=theme-color]').content='#161d25'}catch(e){}</script>
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('ready')},3000)/* safety net if the module fails */</script>
+<script type="module" src="../js/layout-erp.js"></script>
+</head>
+<body class="theme-erp">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ── Navbar ── -->
+<header class="navbar">
+  <button type="button" class="icon-btn nav-toggle" id="navToggle" aria-controls="sidebar" aria-expanded="false" aria-label="Open workspace menu">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <a class="brand" href="#home">
+    <span class="brand-mark" aria-hidden="true">AG</span>
+    <span class="brand-name">Arya Gupta</span>
+  </a>
+
+  <div class="search" id="search">
+    <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <label for="q" class="sr-only">Search pages, projects, experience and skills</label>
+    <input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="qList" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Search or type a command"/>
+    <kbd class="search-kbd" aria-hidden="true">/</kbd>
+    <ul class="search-list" id="qList" role="listbox" aria-label="Search results" hidden></ul>
+  </div>
+
+  <div class="nav-right">
+    <div data-profile-switcher></div>
+    <a class="btn btn-primary" href="../resume-erp.pdf" target="_blank" rel="noopener" data-resume-link aria-label="Print: open the ERP resume PDF in a new tab">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v6H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      <span>Print</span>
+    </a>
+    <button type="button" class="icon-btn theme-btn" id="themeBtn" aria-haspopup="dialog" aria-controls="themeDlg" aria-label="Switch theme">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <img class="avatar" src="../img/arya-face-96.webp" srcset="../img/arya-face-96.webp 1x, ../img/arya-face-192.webp 2x" alt="" width="32" height="32" decoding="async"/>
+  </div>
+</header>
+
+<div class="desk">
+  <!-- ── Workspace sidebar (drawer on phones) ── -->
+  <nav class="sidebar" id="sidebar" aria-label="Workspace">
+    <p class="side-h">Workspace</p>
+    <ul class="side-links">
+      <li><a href="#home" data-route="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>Home</a></li>
+      <li><a href="#modules" data-route="modules"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="19" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="19" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7.2 11 16.8 7M7.2 13l9.6 4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>Modules<span class="count" id="cntModules"></span></a></li>
+      <li><a href="#projects" data-route="projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4zM9 7V5h6v2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>Records<span class="count" id="cntProjects"></span></a></li>
+      <li><a href="#experience" data-route="experience"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Experience<span class="count" id="cntJobs"></span></a></li>
+      <li><a href="#skills" data-route="skills"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v14H5zM5 10h14M10 10v9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>Skills<span class="count" id="cntSkills"></span></a></li>
+      <li><a href="#contact" data-route="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z m0 0 8 7 8-7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>Contact</a></li>
+    </ul>
+    <div class="side-foot">
+      <p class="side-h">Status</p>
+      <p class="side-status"><i aria-hidden="true"></i>Open to ERP roles</p>
+      <p class="side-meta">Jaipur · <time data-ist-clock>--:--</time> IST</p>
+    </div>
+  </nav>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <!-- ── Page ── -->
+  <main class="page" id="main" tabindex="-1">
+
+    <!-- Home workspace -->
+    <section class="view on" data-view="home" aria-labelledby="heroTitle">
+      <p class="greet"><img class="greet-av" src="../img/arya-face-96.webp" srcset="../img/arya-face-96.webp 1x, ../img/arya-face-192.webp 2x" alt="" width="24" height="24" decoding="async"/><span id="greet">Welcome</span> · this desk belongs to Arya Gupta</p>
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="pill"><i aria-hidden="true"></i>Open to ERP roles · Jaipur, India</p>
+          <h1 id="heroTitle" tabindex="-1">ERPNext / Frappe Developer.</h1>
+          <p class="lede">ERP developer and final-year B.Tech CSE student with production experience customizing ERPNext/Frappe at a live manufacturing company, building and maintaining custom modules across Stock, Buying, Assets, Inventory, Sales and HR with a team of 10. Comfortable with workflows, scripting, dashboards, reports, permissions and data migration. Open to ERP roles and relocation.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="#modules">Open the control room</a>
+            <a class="btn btn-ghost-light" href="#projects">Open records</a>
+            <span class="hint">or press <kbd>/</kbd> to search</span>
+          </div>
+        </div>
+        <ul class="hero-stats" aria-label="At a glance">
+          <li><b>6 modules</b><span>Stock, Buying, Assets, Inventory, Sales, HR</span></li>
+          <li><b>Team of 10</b><span>used daily across departments</span></li>
+          <li><b>35% · 50%</b><span>faster queries · fewer data-entry errors</span></li>
+        </ul>
+      </div>
+      <div class="js-fill" id="homeBody"></div>
+    </section>
+
+    <section class="view" data-view="projects" aria-labelledby="projectsH"></section>
+    <section class="view" data-view="project" aria-live="off"></section>
+    <section class="view" data-view="experience" aria-labelledby="experienceH"></section>
+    <section class="view" data-view="job"></section>
+    <section class="view" data-view="skills" aria-labelledby="skillsH"></section>
+
+    <!-- Contact: a "New Message" form view. Behaviour (validation + mail app) comes from main.js -->
+    <section class="view" data-view="contact" aria-labelledby="contactH">
+      <header class="page-head">
+        <div>
+          <p class="crumbs"><a href="#home">Home</a><span aria-hidden="true">/</span><span>Contact</span></p>
+          <h1 id="contactH" tabindex="-1">New Message</h1>
+        </div>
+        <p class="indicator st-draft"><i aria-hidden="true"></i>Not Saved</p>
+      </header>
+      <div class="form-grid">
+        <div class="card">
+          <h2 class="sec-h">Contact details</h2>
+          <dl class="fields one">
+            <div><dt>Email</dt><dd><a href="mailto:Aryajpr2004@gmail.com">Aryajpr2004@gmail.com</a> <button type="button" class="btn btn-default btn-sm" data-copy="Aryajpr2004@gmail.com" aria-label="Copy email address">Copy</button></dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+919352672795">+91 93526 72795</a></dd></div>
+            <div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/arya-gupta-067979256" target="_blank" rel="noopener">linkedin.com/in/arya-gupta-067979256<span class="sr-only"> (opens in new tab)</span></a></dd></div>
+            <div><dt>GitHub</dt><dd><a href="https://github.com/Arya13819" target="_blank" rel="noopener">github.com/Arya13819<span class="sr-only"> (opens in new tab)</span></a></dd></div>
+          </dl>
+        </div>
+        <form class="card cform" id="contactForm" novalidate>
+          <h2 class="sec-h">Message</h2>
+          <label for="cfName">Your name <span class="req" aria-hidden="true">*</span></label>
+          <input id="cfName" name="name" required autocomplete="name"/>
+          <label for="cfEmail">Your email <span class="req" aria-hidden="true">*</span></label>
+          <input id="cfEmail" name="email" type="email" required autocomplete="email"/>
+          <label for="cfMsg">Message <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="cfMsg" name="msg" required></textarea>
+          <p class="form-error" role="alert" hidden></p>
+          <button class="btn btn-primary" type="submit">Send message <kbd aria-hidden="true">Ctrl+S</kbd></button>
+        </form>
+      </div>
+    </section>
+
+    <noscript><p class="nojs">This desk needs JavaScript for projects and experience. Everything is also in my <a href="../resume-erp.pdf">resume (PDF)</a>.</p></noscript>
+    <footer class="foot">© 2026 Arya Gupta · <a href="../">main portfolio</a></footer>
+  </main>
+</div>
+
+<!-- Theme dialog: Light / Dark / Automatic, saved in this browser -->
+<dialog class="theme-dlg" id="themeDlg" aria-labelledby="themeDlgH">
+  <form method="dialog">
+    <header class="dlg-head">
+      <h2 id="themeDlgH">Switch theme</h2>
+      <button class="icon-btn" value="close" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+    <fieldset class="theme-opts">
+      <legend class="sr-only">Theme</legend>
+      <label class="theme-opt"><input type="radio" name="theme" value="light"/>
+        <span class="tp tp-light" aria-hidden="true"><i class="tp-nav"></i><i class="tp-side"></i><i class="tp-card"></i><i class="tp-card"></i><i class="tp-btn"></i></span>
+        <span class="tp-name">Light</span></label>
+      <label class="theme-opt"><input type="radio" name="theme" value="dark"/>
+        <span class="tp tp-dark" aria-hidden="true"><i class="tp-nav"></i><i class="tp-side"></i><i class="tp-card"></i><i class="tp-card"></i><i class="tp-btn"></i></span>
+        <span class="tp-name">Dark</span></label>
+      <label class="theme-opt"><input type="radio" name="theme" value="auto"/>
+        <span class="tp tp-auto" aria-hidden="true"><span class="tp tp-light"><i class="tp-nav"></i><i class="tp-side"></i><i class="tp-card"></i><i class="tp-card"></i><i class="tp-btn"></i></span><span class="tp tp-dark"><i class="tp-nav"></i><i class="tp-side"></i><i class="tp-card"></i><i class="tp-card"></i><i class="tp-btn"></i></span></span>
+        <span class="tp-name">Automatic <small>follows your system</small></span></label>
+    </fieldset>
+    <p class="dlg-note">Saved in this browser. Also in search: type <kbd>theme</kbd>.</p>
+  </form>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
