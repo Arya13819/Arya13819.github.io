@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../" data-profile="swe">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Arya Gupta — Python Developer, Backend &amp; Software Engineering</title>
+<meta name="description" content="Python developer who builds and ships tested, deployed applications: K2 on Flask/PostgreSQL with a 34-test pytest suite and 11 releases, plus ERPNext modules in production. Open to SWE roles."/>
+<!-- Role-specific copy of the main portfolio: kept out of search results, canonical is the root page -->
+<meta name="robots" content="noindex, follow"/>
+<link rel="canonical" href="https://arya13819.github.io/"/>
+<meta name="theme-color" content="#0d1117"/>
+<meta property="og:title" content="Arya Gupta — Python Developer who ships tested, deployed apps"/>
+<meta property="og:description" content="34-test pytest suite and 11 releases on K2, ERPNext modules in production, 92% face recognition at under 200 ms. Open to SWE roles."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://arya13819.github.io/swe/"/>
+<meta property="og:image" content="https://arya13819.github.io/og-image.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23FF6B35'/><text x='50' y='66' font-family='Arial' font-weight='800' font-size='46' fill='white' text-anchor='middle'>AG</text></svg>"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/base.css"/>
+<link rel="stylesheet" href="../css/theme-swe.css"/>
+<script>document.documentElement.classList.add('js')</script>
+<!-- Three.js (pinned) for the intro desk scene; loaded only on capable desktops -->
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"}}
+</script>
+<script type="module" src="../js/layout-swe.js"></script>
+</head>
+<body class="theme-swe">
+<a class="skip-link" href="#editor">Skip to editor</a>
+
+<!-- ── Intro: 3D desk hero, then the IDE takes over (desktop + GPU, once per session) ── -->
+<div class="intro" id="intro" hidden>
+  <canvas id="deskScene" aria-hidden="true"></canvas>
+  <div class="intro-copy">
+    <p class="mono intro-prompt">arya@portfolio:~$ <span>code .</span></p>
+    <p class="intro-title" id="introTitle"></p>
+    <ul class="intro-proof mono" id="introProof"></ul>
+    <button type="button" class="intro-skip mono" id="introSkip">Open the IDE <kbd>↵</kbd></button>
+  </div>
+</div>
+
+<div class="ide" id="ide">
+  <!-- Title bar -->
+  <header class="titlebar">
+    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <button type="button" class="tb-btn explorer-toggle" id="explorerToggle" aria-controls="explorer" aria-expanded="false" aria-label="Show explorer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <p class="tb-title mono"><span id="tbFile">about.md</span> — arya-gupta / portfolio</p>
+    <div class="tb-right">
+      <div data-profile-switcher></div>
+      <a class="tb-resume mono" href="../resume-swe.pdf" target="_blank" rel="noopener" data-resume-link>resume.pdf ↗<span class="sr-only"> (opens in new tab)</span></a>
+    </div>
+  </header>
+
+  <div class="workbench">
+    <!-- Activity bar -->
+    <div class="activity" aria-hidden="true">
+      <span class="act on" title="Explorer"><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z M14 3v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      <span class="act" title="Source control"><svg viewBox="0 0 24 24"><circle cx="6" cy="5" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="19" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="9" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6 7v10M18 11c0 4-6 3-11 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      <span class="act" title="Run"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      <span class="act act-account" title="Accounts"><img class="acct-av" src="../img/arya-face-96.webp" srcset="../img/arya-face-96.webp 1x, ../img/arya-face-192.webp 2x" alt="" width="24" height="24" decoding="async"/></span>
+    </div>
+
+    <!-- Explorer (drawer on phones) -->
+    <nav class="explorer" id="explorer" aria-label="Explorer">
+      <p class="ex-head mono">Explorer</p>
+      <p class="ex-root mono">▾ PORTFOLIO</p>
+      <ul class="ex-tree mono" id="exTree"></ul>
+    </nav>
+    <div class="scrim" id="scrim" hidden></div>
+
+    <!-- Editor -->
+    <main class="editor" id="editor" tabindex="-1">
+      <div class="tabs" role="group" aria-label="Open files" id="tabs"></div>
+      <div class="views" id="views">
+        <noscript><p class="nojs">This IDE needs JavaScript. Everything is also in my <a href="../resume-swe.pdf">resume (PDF)</a>, or email <a href="mailto:Aryajpr2004@gmail.com">Aryajpr2004@gmail.com</a>.</p></noscript>
+      </div>
+
+      <!-- Terminal panel -->
+      <section class="terminal" id="terminal" aria-label="Terminal">
+        <div class="term-head mono">
+          <span class="term-tab on">TERMINAL</span><span class="term-tab">bash</span>
+          <button type="button" class="tb-btn term-toggle" id="termToggle" aria-controls="termBody" aria-expanded="true" aria-label="Hide terminal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div class="term-body mono" id="termBody">
+          <div class="term-out" id="termOut" role="log" aria-live="polite" aria-label="Terminal output"></div>
+          <form class="term-in" id="termForm" autocomplete="off">
+            <label for="termInput"><span aria-hidden="true">arya@portfolio:~$</span><span class="sr-only">Terminal command (try help)</span></label>
+            <input id="termInput" name="cmd" spellcheck="false" autocapitalize="off" placeholder="type help"/>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Status bar -->
+  <footer class="statusbar mono">
+    <span class="sb-item">⎇ main</span>
+    <span class="sb-item sb-ok"><i aria-hidden="true"></i>Open to work</span>
+    <span class="sb-item sb-hide-sm">Jaipur · <time data-ist-clock>--:--</time> IST</span>
+    <span class="sb-spacer"></span>
+    <span class="sb-item sb-hide-sm" id="sbPos">Ln 1, Col 1</span>
+    <span class="sb-item">Python 3.12</span>
+    <span class="sb-item sb-hide-sm">UTF-8</span>
+  </footer>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
