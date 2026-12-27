@@ -32,7 +32,7 @@ const PROJECT_DOMAIN = { frames: ['cv'], ipl: ['analytics'], k2: ['sql'], erpnex
 const DOMAIN_LABEL = Object.fromEntries(DOMAINS.map(d => [d.id, d.label]));
 
 /* KPI tiles: the profile's KPIs plus the two ERPNext results, each with its source. */
-const SOURCE = { frames: 'FRAMES benchmark', ipl: 'IPL analysis', erpnext: 'ERPNext internship' };
+const SOURCE = { frames: 'FRAMES benchmark', ipl: 'IPL analysis', erpnext: 'ERPNext work' };
 const ORDER = { cv: 0, sql: 1, analytics: 2 }; // strongest numbers lead
 const KPIS = [
   ...P.kpis,
@@ -51,7 +51,7 @@ function render() {
   $('#sources').innerHTML = [
     ['FRAMES benchmark', 'evaluate.py'],
     ['pytest suites', 'K2 · FRAMES'],
-    ['ERPNext internship', 'Classic Signages'],
+    ['ERPNext work', 'Classic Signages'],
     ['IPL analysis', 'GitHub repo'],
     ['ipl-data.js', 'sample', true],
   ].map(([k, v, sample]) => `<li${sample ? ' class="sample"' : ''}><i aria-hidden="true"></i><span>${esc(k)}</span><small>${esc(v)}</small></li>`).join('');

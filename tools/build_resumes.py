@@ -109,7 +109,7 @@ CYBER = [
     Paragraph("Cyber Instant Pvt. Ltd., Indore", sub),
 ]
 CLASSIC = [
-    row("ERP Developer Intern", "Jan 2026 – Present"),
+    row("ERP Developer", "Jan 2026 – Present"),
     Paragraph("Classic Signages Pvt. Ltd., Jaipur", sub),
 ]
 
@@ -149,7 +149,7 @@ ERP = [
     ]),
 
     *head("Experience"),
-    row("ERP Developer Intern", "Jan 2026 – Present"),
+    row("ERP Developer", "Jan 2026 – Present"),
     Paragraph("Classic Signages Pvt. Ltd., Jaipur", sub),
     bullets([
         "Built and maintained custom ERPNext modules across <b>Stock, Buying, Assets, Inventory, Sales and HR</b> for a manufacturing company, working in a team of 10.",
@@ -207,7 +207,7 @@ DEFAULT = [
 
     *head("Key Highlights"),
     bullets([
-        "<b>2 internships</b> with production work: ERPNext modules at a manufacturing company and a face recognition system at an AI company.",
+        "<b>2 industry roles</b> with production work: ERPNext modules at a manufacturing company and a face recognition system at an AI company.",
         "<b>35% faster</b> query processing and <b>50% fewer</b> data-entry errors in a live ERP.",
         "<b>92% accuracy at under 200 ms</b> for real-time face recognition.",
         "<b>2 live apps</b> on Render (K2 and FRAMES), backed by 34 + 28 pytest tests.",
@@ -275,11 +275,11 @@ SWE = [
     Paragraph(
         "Final-year B.Tech CSE student and Python developer who builds and ships tested, deployed applications. Built K2, a "
         "Flask/PostgreSQL app with a 34-test pytest suite and automated deployment across 11 releases, and delivered custom "
-        "ERPNext modules used daily in production during an internship. Open to SWE roles and relocation.", body),
+        "ERPNext modules used daily in production at a live signage company. Open to SWE roles and relocation.", body),
 
     *head("Key Highlights"),
     bullets([
-        "<b>2 internships</b> with production code shipped: ERPNext modules at a live signage company and a face recognition system at an AI company.",
+        "<b>2 industry roles</b> with production code shipped: ERPNext modules at a live signage company and a face recognition system at an AI company.",
         "<b>34-test pytest suite</b> and <b>11 versioned releases</b> on K2, auto-deployed through a GitHub to Render pipeline.",
         "<b>35% faster</b> query processing and <b>50% fewer</b> data-entry errors after SQL optimization and data migration in ERPNext.",
         "<b>92% accuracy at under 200 ms</b> for real-time face recognition, validated with a benchmark script.",
@@ -339,7 +339,7 @@ DATA = [
     Paragraph(
         "Final-year B.Tech CSE student with hands-on experience in computer vision, SQL and exploratory data analysis. Built a face "
         "recognition system reaching 92% accuracy at under 200 ms, analysed 12 years of IPL data with 15+ visualizations, and "
-        "automated SQL reporting pipelines in production during an ERP internship. Open to Data / ML roles and relocation.", body),
+        "automated SQL reporting pipelines in production in an ERP role. Open to Data / ML roles and relocation.", body),
 
     *head("Key Highlights"),
     bullets([

@@ -41,7 +41,7 @@ export const EDUCATION = {
 export const EXPERIENCE = [
   {
     id: 'classic',
-    role: 'ERP Developer Intern',
+    role: 'ERP Developer',
     company: 'Classic Signages Pvt. Ltd.',
     city: 'Jaipur',
     dates: 'Jan 2026 – Present',
@@ -461,7 +461,7 @@ export const PROFILES = {
     summary: 'Computer Science graduate (B.Tech, 2026) with hands-on production experience in ERP development and applied machine learning. Deployed custom ERPNext modules used daily across departments at a live company, built a real-time face recognition system achieving 92% accuracy at <200ms latency, and shipped a live, test-covered full-stack finance web app. Strong in Python, SQL optimization, and turning manual business workflows into automated systems.',
     now: 'Building ERPNext modules at Classic Signages · Open to SWE / Data / ERP roles',
     highlights: [
-      { value: [{ count: 2 }], title: 'internships shipping production code', sub: 'ERP at Classic Signages · AI/ML at Cyber Instant' },
+      { value: [{ count: 2 }], title: 'industry roles shipping production code', sub: 'ERP at Classic Signages · AI/ML at Cyber Instant' },
       { value: [{ count: 34, unit: ' tests' }, { count: 11, unit: ' releases' }], title: 'K2 ships with a tested, versioned pipeline', sub: 'pytest suite, tagged GitHub changelogs' },
       { value: [{ count: 35, suffix: '%' }, { count: 50, suffix: '%' }], title: 'faster ERPNext queries, fewer data-entry errors', sub: 'SQL optimization and automated reporting' },
       { value: [{ count: 92, suffix: '%', unit: ' at' }, { count: 200, prefix: '<', unit: ' ms' }], title: 'real-time face recognition accuracy', sub: 'OpenCV + Dlib, backed by a benchmark script' },
@@ -504,9 +504,9 @@ export const PROFILES = {
     heroHeadline: 'Python Developer who ships tested, deployed apps.',
     heroSubline: 'Final-year B.Tech CSE student and Python developer who builds and ships tested, deployed applications.',
     statusPill: 'Open to SWE roles · Jaipur, India',
-    summary: 'Final-year B.Tech CSE student and Python developer who builds and ships tested, deployed applications. Built K2, a Flask/PostgreSQL app with a 34-test pytest suite and automated deployment across 11 releases, and delivered custom ERPNext modules used daily in production during an internship. Open to SWE roles and relocation.',
+    summary: 'Final-year B.Tech CSE student and Python developer who builds and ships tested, deployed applications. Built K2, a Flask/PostgreSQL app with a 34-test pytest suite and automated deployment across 11 releases, and delivered custom ERPNext modules used daily in production at a live signage company. Open to SWE roles and relocation.',
     highlights: [
-      { value: [{ count: 2 }], title: 'internships with production code shipped', sub: 'ERPNext modules at a live signage company and a face recognition system at an AI company' },
+      { value: [{ count: 2 }], title: 'industry roles with production code shipped', sub: 'ERPNext modules at a live signage company and a face recognition system at an AI company' },
       { value: [{ count: 34, unit: ' tests' }, { count: 11, unit: ' releases' }], title: '34-test pytest suite and 11 versioned releases on K2', sub: 'auto-deployed through a GitHub to Render pipeline' },
       { value: [{ count: 35, suffix: '%' }, { count: 50, suffix: '%' }], title: 'faster queries, fewer data-entry errors in ERPNext', sub: 'after SQL optimization and ETL migration' },
       { value: [{ count: 92, suffix: '%', unit: ' at' }, { count: 200, prefix: '<', unit: ' ms' }], title: 'real-time face recognition, validated with a benchmark script', sub: 'OpenCV + Dlib' },
@@ -550,7 +550,7 @@ export const PROFILES = {
     heroHeadline: 'Python Developer for data & computer vision.',
     heroSubline: 'Final-year B.Tech CSE student with hands-on experience in computer vision, SQL and exploratory data analysis.',
     statusPill: 'Open to Data / ML roles · Jaipur, India',
-    summary: 'Final-year B.Tech CSE student with hands-on experience in computer vision, SQL and exploratory data analysis. Built a face recognition system reaching 92% accuracy at under 200 ms, analysed 12 years of IPL data with 15+ visualizations, and automated SQL reporting pipelines in production during an ERP internship. Open to Data / ML roles and relocation.',
+    summary: 'Final-year B.Tech CSE student with hands-on experience in computer vision, SQL and exploratory data analysis. Built a face recognition system reaching 92% accuracy at under 200 ms, analysed 12 years of IPL data with 15+ visualizations, and automated SQL reporting pipelines in production in an ERP role. Open to Data / ML roles and relocation.',
     highlights: [
       { value: [{ count: 92, suffix: '%', unit: ' at' }, { count: 200, prefix: '<', unit: ' ms' }], title: 'face recognition accuracy (OpenCV + Dlib)', sub: 'validated with a benchmark script' },
       { value: [{ count: 12, unit: ' years' }], title: 'of IPL data analysed', sub: '500+ players, 8 teams, 60+ venues, 15+ visualizations' },

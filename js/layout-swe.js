@@ -30,7 +30,7 @@ const headline = () => esc(P.heroHeadline).replace('tested, deployed', '<em>test
 const projIds = P.orderedProjectIds.filter(id => PROJECTS[id]);
 const FILES = [
   { key: 'about', name: 'about.md', ico: 'md', icoTxt: 'M↓', desc: 'Who I am and the proof, in one screen' },
-  { key: 'experience', name: 'experience.log', ico: 'log', icoTxt: '≡', desc: 'Internships as a git log' },
+  { key: 'experience', name: 'experience.log', ico: 'log', icoTxt: '≡', desc: 'Work experience as a git log' },
   ...projIds.map(id => ({
     key: `projects/${id}`, name: 'README.md', dir: id, ico: 'md', icoTxt: 'M↓', project: id,
     desc: projectFor(ID, id).problemLine,
